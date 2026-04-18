@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #eef0f3;
+}
+
+.status-msg {
+  padding: 20px 24px;
+  color: #555;
+}
+
+.status-msg.error { color: #c00; }
+
+.login-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 16px;
+}
+
+.login-screen h1 { font-size: 28px; color: #0078d4; }
+.login-screen p  { color: #555; }
+
+.login-btn {
+  background: #0078d4;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login-btn:hover { background: #106ebe; }
